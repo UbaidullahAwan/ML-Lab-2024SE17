@@ -32,7 +32,7 @@ car-price-predictor/
 pip install -r requirements-dev.txt
 uvicorn index:app --reload
 ```
-Open http://127.0.0.1:8000  (API docs at /docs)
+Open [Click at this link](https://car-price-predictor-uajk.vercel.app/)  (API docs at /docs)
 
 ## Run tests
 
