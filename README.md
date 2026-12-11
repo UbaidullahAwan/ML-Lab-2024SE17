@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Used Car Price Predictor
 
 Multiple Linear Regression model served by a FastAPI backend, with a plain HTML/CSS/JS
@@ -51,3 +52,23 @@ pytest
 1. Push this folder to GitHub (files at the repo root).
 2. vercel.com -> Add New -> Project -> import the repo.
 3. Leave all settings as they are and click Deploy.
+=======
+Machine Learning Labs
+
+This repository contains my Machine Learning lab tasks, practical implementations, and experiments as a Software Engineering student.
+
+Technologies
+- Python
+- NumPy and Pandas
+- Matplotlib and Scikit-learn
+- Jupyter Notebook
+
+Objectives
+- Learn fundamental Machine Learning concepts.
+- Implement ML algorithms through practical exercises.
+- Develop problem-solving and data analysis skills.
+
+About
+This repository documents my academic learning and practical progress in Machine Learning.
+
+>>>>>>> 2c1a9c9d79ea2b9d3cd770a97da2d34749415393
