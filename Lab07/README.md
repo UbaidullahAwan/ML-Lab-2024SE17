@@ -24,7 +24,10 @@ car-price-predictor/
 ├── requirements.txt    only what Vercel needs (fastapi)
 └── requirements-dev.txt
 ```
+## Deployment
 
+The modal is deployed on vercel click the following link:
+https://car-price-predictor-uajk.vercel.app/
 ## Run locally
 
 ```
