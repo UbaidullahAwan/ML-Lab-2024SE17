@@ -1,5 +1,0 @@
--r requirements.txt
--r train/requirements.txt
-uvicorn
-httpx
-pytest
